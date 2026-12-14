@@ -13,6 +13,7 @@ descriptionLong:
 technologies: [ai, huggingface, jupyter, matplot, numpy, pandas, plotly, python, pytorch, sklearn]
 tags: [class]
 logo: readme-images/predictions2_169.png
+gif: readme-images/Road-extraction.gif
 screenShoots:
   - readme-images/data-augmentation_169.png
   - readme-images/data-augmentation2_169.png
@@ -23,6 +24,7 @@ screenShoots:
   - readme-images/predictions_169.png
   - readme-images/predictions2_169.png
   - readme-images/thumbnail_169.png
+  - readme-images/Road-extraction.gif
 date:
   en: Sep 2025
   es: Sep 2025

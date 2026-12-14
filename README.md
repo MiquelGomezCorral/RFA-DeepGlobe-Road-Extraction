@@ -88,6 +88,7 @@ options:
 ## Gallery
 
 <p align="center">
+  <img src="readme-images/Road-extraction.gif" alt="Road extraction" width="48%" />
   <img src="readme-images/thumbnail_169.png" alt="thumbnail" width="48%" />
   <img src="readme-images/data-augmentation2_169.png" alt="data augmentation2" width="48%" />
   <img src="readme-images/data-augmentation_169.png" alt="data augmentation" width="48%" />
